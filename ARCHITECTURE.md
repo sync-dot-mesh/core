@@ -6,8 +6,7 @@
 > together. The org's [profile README](https://github.com/sync-dot-mesh/.github)
 > is the concise, current-shape overview; this is the depth behind it.
 
-**License:** AGPLv3 with an additional attribution term — see
-[Licensing](#licensing) and the repo's `LICENSE` file.
+**Licence:** [0BSD](LICENSE).
 
 ---
 
@@ -28,7 +27,7 @@
 13. [Build System and CI](#13-build-system-and-ci)
 14. [Testing](#14-testing)
 15. [Development Environment](#15-development-environment)
-16. [Licensing](#16-licensing)
+16. [Licence](#16-licence)
 17. [Implementation Roadmap](#17-implementation-roadmap)
 
 ---
@@ -446,8 +445,7 @@ nodes is TLS 1.3 in transit regardless.
 
 Git Sync licences are signed tokens (EdDSA), validated entirely
 offline against a public key bundled in the binary — no outbound
-network call, no phone-home. See §16 for how this interacts with the
-project's actual license choice.
+network call, no phone-home.
 
 ---
 
@@ -673,24 +671,9 @@ already there, rather than a separate, disconnected environment.
 
 ---
 
-## 16. Licensing
+## 16. Licence
 
-**AGPLv3**, with an additional term under GPLv3/AGPLv3 Section 7(b)
-requiring preservation of author attribution. Full text in the repo's
-`LICENSE` file. This replaces the original "Core MIT, paid features
-source-available" plan.
-
-Why the change: AGPL guarantees the entire codebase — including any
-paid-feature code — stays open source through any fork, which a
-permissive license like MIT does not enforce, and which a
-source-available license (BSL, SSPL, etc.) explicitly trades away in
-the other direction. Paid features (Git Sync) work under this model as
-an officially-issued, signed license key plus ongoing support — the
-gating code is itself open and technically forkable, which is an
-accepted consequence of the license, not a loophole. AGPL's specific
-addition over plain GPL — closing the "modify and run as a network
-service without sharing changes" gap — matters here given the
-project's optional relay tier and license-issuance service.
+[0BSD](LICENSE).
 
 ---
 
