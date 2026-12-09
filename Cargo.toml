@@ -13,7 +13,7 @@ members = [
 version = "0.1.0"
 edition = "2021"
 rust-version = "1.75"
-license = "AGPL-3.0-or-later"
+license = "0BSD"
 
 [workspace.dependencies]
 tokio = { version = "1", features = ["rt-multi-thread", "macros", "signal", "net", "time", "fs", "process"] }
